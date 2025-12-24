@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <ul class="blog-list">
+    <li *ngFor="let post of blogPosts">
+      <button (click)="toggleDescription(post.id)">
+        {{ post.title }}
+      </button>
+      <p *ngIf="selectedPostId === post.id" class="description">
+        {{ post.description }}
+      </p>
+    </li>
+  </ul>
+</div>

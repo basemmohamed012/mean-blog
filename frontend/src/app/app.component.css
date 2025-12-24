@@ -1,0 +1,73 @@
+/* Container */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #4f46e5; /* Indigo */
+  margin-bottom: 30px;
+}
+
+/* Blog List */
+.blog-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.blog-list li {
+  margin-bottom: 15px;
+}
+
+/* Buttons for titles */
+.blog-list button {
+  width: 100%;
+  text-align: left;
+  padding: 15px 20px;
+  border-radius: 12px;
+  border: none;
+  background: #ede9fe; /* Light Indigo */
+  font-weight: bold;
+  color: #4f46e5;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.blog-list button:hover {
+  background: #ddd6fe;
+  transform: translateY(-2px);
+}
+
+/* Description */
+.description {
+  margin-top: 10px;
+  padding: 15px 20px;
+  background: #f9fafb;
+  border-left: 5px solid #4f46e5;
+  border-radius: 10px;
+  color: #333;
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: fadeIn 0.3s forwards;
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
